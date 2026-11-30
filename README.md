@@ -15,7 +15,7 @@
   &nbsp;·&nbsp;
   <a href="https://facebookresearch.github.io/rlr_scale4d/scale4d.pdf"><strong>Technical Report</strong></a>
   &nbsp;·&nbsp;
-  <a title="Paper publication pending"><strong>Paper</strong></a>
+  <a href="https://arxiv.org/abs/2611.35119"><strong>Paper</strong></a>
   &nbsp;·&nbsp;
   <a href="https://facebookresearch.github.io/rlr_scale4d/demo.html"><strong>Demo</strong></a>
   &nbsp;·&nbsp;
